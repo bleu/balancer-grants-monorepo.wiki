@@ -43,3 +43,7 @@ The [`packages/`](./packages) directory shelters the core components:
 - **eslint Configuration** ([`packages/eslint-config/`](./packages/eslint-config)): repo-wide JS/TS linting configs.
 
 - **TS Config** ([`packages/tsconfig/`](./packages/tsconfig)): tsconfig.json templates for different types of packages.
+
+### **lib/**
+
+the lib in the root of this repo is a symlink stemming from a requirement from [Foundry](https://github.com/foundry-rs/foundry), which we use in the pool metadata contracts and uses git submodules to manage dependencies. Most of the times you won't need to care about it, and you don't need to recurse submodules unless you need to build the pool metadata contracts.
