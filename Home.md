@@ -4,7 +4,7 @@ Welcome to the **Balancer Tools** repository. At Bleu, we're committed to enhanc
 
 ## **Repository Structure**
 
-### **Apps**
+### **apps/**
 
 Explore our deployable applications in the [`apps/`](./apps) directory:
 
@@ -30,7 +30,7 @@ Explore our deployable applications in the [`apps/`](./apps) directory:
 
     - **Subgraph** ([`apps/pool-metadata/contracts`](./apps/pool-metadata/contracts)): A Subgraph project updating via events from the PoolMetadataRegistry contract and supports the NextJS frontend with data.
 
-### **Packages**
+### **packages/**
 
 The [`packages/`](./packages) directory shelters the core components:
 
