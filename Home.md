@@ -34,12 +34,12 @@ Explore our deployable applications in the [`apps/`](./apps) directory:
 
 The [`packages/`](./packages) directory shelters the core components:
 
-- **GQL** ([`packages/gql/`](./packages/gql)): Bridges the UI and the Subgraph's GraphQL server.
+- **GQL** ([`packages/gql/`](./packages/gql)): bridges the UI and Balancer's Subgraphs GraphQL servers.
 
 - **Math** ([`packages/math-poolsimulator/`](./packages/math-poolsimulator) & [`packages/math-stableswapsimulator/`](./packages/math-stableswapsimulator)): Mathematical backbone for pool mechanisms.
 
-- **Utils** ([`packages/utils/`](./packages/utils)): Ensuring coding consistency and simplified maintenance.
+- **utils** ([`packages/utils/`](./packages/utils)): shared code consistency and simplified maintenance.
 
-- **Eslint Configuration** ([`packages/eslint-config/`](./packages/eslint-config)): Our code quality guard.
+- **eslint Configuration** ([`packages/eslint-config/`](./packages/eslint-config)): repo-wide JS/TS linting configs.
 
-- **TS Config** ([`packages/tsconfig/`](./packages/tsconfig)): Safeguarding type integrity and code standardization.
+- **TS Config** ([`packages/tsconfig/`](./packages/tsconfig)): tsconfig.json templates for different types of packages.
