@@ -14,6 +14,8 @@ Explore our deployable applications in the [`apps/`](./apps) directory:
 
   - **Internal Manager** ([`apps/balancer-tools/src/app/internalmanager/`](./apps/balancer-tools/src/app/internalmanager)): Streamlines management of your internal balances.
 
+    - [Video of Internal Manager App Tour](https://www.loom.com/share/0b04ce0ae00a4e58a71e43e5f8f470f1?sid=98d5ee66-62d9-4972-9902-85ef68d2f94a)
+
   - **Stable Swap Simulator** ([`apps/balancer-tools/src/app/stableswapsimulator/`](./apps/balancer-tools/src/app/stableswapsimulator)): Dive deep into stable pool behaviors.
 
   - **Pools Simulator** ([`apps/balancer-tools/src/app/poolsimulator/`](./apps/balancer-tools/src/app/poolsimulator)): An extension of the Stable Swap Simulator to analyze stable pools intricately.
