@@ -18,7 +18,7 @@ Explore our deployable applications in the [`apps/`](./apps) directory:
 
   - **Stable Swap Simulator** ([`apps/balancer-tools/src/app/stableswapsimulator/`](./apps/balancer-tools/src/app/stableswapsimulator)): Dive deep into stable pool behaviors.
 
-  - **Pools Simulator** ([`apps/balancer-tools/src/app/poolsimulator/`](./apps/balancer-tools/src/app/poolsimulator)): An extension of the Stable Swap Simulator to analyze stable pools intricately.
+  - **Pools Simulator** ([`apps/balancer-tools/src/app/poolsimulator/`](./apps/balancer-tools/src/app/poolsimulator)): An extension of the Stable Swap Simulator to analyze different Balancer pool types.
 
   - **DAO Admin** ([`apps/balancer-tools/src/app/daoadmin/`](./apps/balancer-tools/src/app/daoadmin)): Tool currently dropped from active development.
 
