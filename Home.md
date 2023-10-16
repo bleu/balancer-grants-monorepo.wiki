@@ -26,7 +26,7 @@ Explore our deployable applications in the [`apps/`](./apps) directory:
 
   - **Historical APR** ([`apps/balancer-tools/src/app/apr/`](./apps/balancer-tools/src/app/apr)): A visual guide to Balancer pools' historical APR.
 
-- **Gyro ECLP API** ([`apps/gyro-eclp-api/`](./apps/gyro-eclp-api)): [Description needed]
+- **Gyro ECLP API** ([`apps/gyro-eclp-api/`](./apps/gyro-eclp-api)): [Gyro E-CLP](https://docs.gyro.finance/gyroscope-protocol/concentrated-liquidity-pools/e-clps) has parameters that are calculated off-chain and save it on contract initialization. This minimal API calculates those values based on more intuitive parameters. If you would like more information check this [technical documentation](https://2063019688-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MU527HCtxlYaQoNazhF%2Fuploads%2Fh7LxmzxixMlcZfja8q2K%2FE-CLP%20high-precision%20calculations.pdf?alt=media&token=f4fd00a2-3cb7-4318-a8f3-ed06ecdf52dd).
 
 - **Pool Metadata** ([`apps/pool-metadata/`](./apps/pool-metadata)): Bridges pools to their corresponding IPFS CIDs.
 
