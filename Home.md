@@ -16,9 +16,11 @@ Explore our deployable applications in the [`apps/`](./apps) directory:
 
     - [Video of Internal Manager App Tour](https://www.loom.com/share/0b04ce0ae00a4e58a71e43e5f8f470f1?sid=98d5ee66-62d9-4972-9902-85ef68d2f94a)
 
-  - **Stable Swap Simulator** ([`apps/balancer-tools/src/app/stableswapsimulator/`](./apps/balancer-tools/src/app/stableswapsimulator)): Dive deep into stable pool behaviors.
+  - **Pools Simulator** ([`apps/balancer-tools/src/app/poolsimulator/`](./apps/balancer-tools/src/app/poolsimulator)): Dive deep into stable, Gyro and FX pool behaviors.
 
-  - **Pools Simulator** ([`apps/balancer-tools/src/app/poolsimulator/`](./apps/balancer-tools/src/app/poolsimulator)): An extension of the Stable Swap Simulator to analyze different Balancer pool types.
+    - [Stable Pools Demo Video](https://www.loom.com/share/b833f62e24b145c0b9c8796e3f1d83a0)
+    - [Gyro Pools and Cross AMM Analysis Demo Video](https://www.loom.com/share/84dabff2a6ab4032bcf8037bd6935391)
+    - [FX Pools Demo Video](https://www.loom.com/share/d9415d219439432481f962966d409b4a?sid=17797527-49b7-4d4f-9a3f-c4a6e0bd26bf)
 
   - **DAO Admin** ([`apps/balancer-tools/src/app/daoadmin/`](./apps/balancer-tools/src/app/daoadmin)): Tool currently dropped from active development.
 
